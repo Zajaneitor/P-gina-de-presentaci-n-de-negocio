@@ -1,0 +1,56 @@
+/* --- SECCIÓN SOBRE NOSOTROS --- */
+.about-section {
+    padding: 60px 20px;
+    background-color: #ffffff; /* Fondo blanco limpio */
+    font-family: sans-serif;    /* Usa la fuente que tengas por defecto */
+}
+
+.about-container {
+    max-width: 1000px; /* Centra el contenido para que no se estire de más */
+    margin: 0 auto;
+    text-align: left;  /* Alineado a la izquierda como en tu diseño */
+}
+
+.about-container h2 {
+    font-size: 36px;
+    color: #0b1a30;    /* Azul muy oscuro/negro para el título */
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.about-description {
+    font-size: 16px;
+    color: #64748b;    /* Gris suave para los textos secundarios */
+    margin-bottom: 40px;
+}
+
+/* --- CONTENEDOR DE TARJETAS (FLEXBOX) --- */
+.cards-grid {
+    display: flex;
+    gap: 20px;         /* Espacio entre las tarjetas */
+    flex-wrap: wrap;   /* Si la pantalla es chica (celular), se bajan solas */
+}
+
+/* --- TARJETAS INDIVIDUALES --- */
+.info-card {
+    flex: 1;           /* Hace que las 3 midan exactamente lo mismo */
+    min-width: 250px;  /* Evita que se aplasten de más en pantallas chicas */
+    padding: 25px;
+    border: 1px solid #e2e8f0; /* Borde delgadito y gris */
+    border-radius: 12px;       /* Esquinas redondeadas como tu boceto */
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02); /* Sombra súper sutil */
+}
+
+.info-card h3 {
+    font-size: 18px;
+    color: #0b1a30;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.info-card p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.5;
+}

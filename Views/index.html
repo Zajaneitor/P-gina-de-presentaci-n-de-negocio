@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nombre del Negocio | Carta de Presentación</title>
+    <meta name="description" content="Descripción breve y atractiva sobre lo que hace el negocio de tu amigo.">
+    
+    <link rel="stylesheet" href="../Designs/Body.css">    
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <!-- CSS de Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- JS de Bootstrap (obligatorio para que el menú de cel se abra al picarle) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+
+<!-- ENCABEZADO: Navbar de Bootstrap -->
+<header class="bg-white border-bottom sticky-top">
+    <nav class="navbar navbar-expand-md navbar-light container py-3">
+        <div class="container-fluid">
+            <!-- Logotipo / Nombre de la empresa -->
+            <a class="navbar-brand fw-bold fs-4 text-dark" href="#">MiEmpresa</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Pestañas de navegación alineadas a la derecha -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3 text-center">
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold text-dark" href="#nosotros">Quiénes somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold text-dark" href="#ubicacion">Ubicación</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold text-dark" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold text-dark" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- CONTENIDO PRINCIPAL -->
+<main>
+    <!-- SECCIÓN 1: Hero (Sección de Bienvenida estilizada con Bootstrap) -->
+    <section id="inicio" class="hero-section d-flex align-items-center bg-light" style="min-height: 60vh;">
+        <div class="container text-start py-5">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold text-dark mb-3">Bienvenido a Emiliano logistics </h1>
+                    <p class="lead text-muted mb-4">La mejor solución para tus necesidades en Monterrey.</p>
+                    <a href="#contacto" class="btn btn-primary btn-lg px-4 fs-6 fw-semibold rounded-3">Saber más</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+
+    <!-- Vinculación del archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
